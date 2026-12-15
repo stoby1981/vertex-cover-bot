@@ -1,5 +1,4 @@
-import os
-import sys
+import os, sys
 
 sys.setrecursionlimit(10000)
 
